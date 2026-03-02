@@ -1,0 +1,415 @@
+/* Chatoyer Collapsible Bund Quote Tool – matches wp-content/tool.html UI */
+
+.chatoyer-bund-tool {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #4a494a;
+  font-size: 12pt;
+  /* Chatoyer brand (same as tool.html :root) */
+  --brand-white: #ffffff;
+  --brand-ash: #4a494a;
+  --brand-blue: #0079c0;
+  --brand-orange: #f8a51f;
+  --bg: var(--brand-white);
+  --card: var(--brand-white);
+  --ink: var(--brand-ash);
+  --muted: var(--brand-ash);
+  --border: #e5e7eb;
+  --soft: #f3f4f6;
+  --info: #f5fbff;
+  --infoBorder: #b9ddf3;
+  --optBg: #f3f4f6;
+  --optBorder: #e5e7eb;
+  --greenBg: #dcfce7;
+  --greenBorder: #86efac;
+  --greenInk: #14532d;
+}
+
+.chatoyer-bund-tool *,
+.chatoyer-bund-tool *::before,
+.chatoyer-bund-tool *::after {
+  box-sizing: border-box;
+}
+
+/* Root is .chatoyer-bund-tool.container – so target when both classes present */
+.chatoyer-bund-tool.container {
+  max-width: 1040px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.chatoyer-bund-tool .card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.chatoyer-bund-tool .header {
+  background: var(--brand-blue);
+  color: var(--brand-white);
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.chatoyer-bund-tool .header-title {
+  font-family: 'Arial Black', Arial, Helvetica, sans-serif;
+  font-size: 20pt;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin: 0 auto 8px auto;
+  max-width: 820px;
+}
+
+.chatoyer-bund-tool .header img {
+  max-width: 220px;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px auto;
+}
+
+.chatoyer-bund-tool .lead {
+  margin: 0 auto;
+  max-width: 760px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  opacity: 0.95;
+  line-height: 1.35;
+}
+
+.chatoyer-bund-tool .bund-icon {
+  display: block;
+  margin: 10px auto 6px auto;
+  max-width: 280px;
+  height: auto;
+}
+
+.chatoyer-bund-tool .section-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+  background: var(--card);
+  text-transform: none;
+}
+
+.chatoyer-bund-tool .body {
+  padding: 14px 16px;
+}
+
+.chatoyer-bund-tool .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.chatoyer-bund-tool label {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  text-transform: uppercase;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.chatoyer-bund-tool input,
+.chatoyer-bund-tool select,
+.chatoyer-bund-tool textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  background: #fff;
+}
+
+.chatoyer-bund-tool .hint {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9pt;
+  color: var(--ink);
+  opacity: 0.8;
+  margin-top: 6px;
+  line-height: 1.35;
+}
+
+.chatoyer-bund-tool .fine {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9pt;
+  font-style: italic;
+  color: var(--ink);
+  opacity: 0.8;
+  line-height: 1.35;
+}
+
+.chatoyer-bund-tool .err {
+  display: none;
+  color: #b91c1c;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.chatoyer-bund-tool .btn {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--brand-orange);
+  border-radius: 12px;
+  background: var(--brand-orange);
+  color: var(--brand-ash);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  cursor: pointer;
+}
+
+.chatoyer-bund-tool .btn:hover {
+  opacity: 0.92;
+}
+
+.chatoyer-bund-tool .btn.secondary {
+  background: var(--brand-white);
+  color: var(--brand-blue);
+  border: 1px solid var(--brand-blue);
+}
+
+.chatoyer-bund-tool .btn.danger {
+  background: #fff1f2;
+  color: #9f1239;
+  border: 1px solid #fecdd3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.chatoyer-bund-tool .btn.small {
+  padding: 8px 10px;
+  font-size: 13px;
+  border-radius: 10px;
+  width: auto;
+}
+
+.chatoyer-bund-tool .toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.chatoyer-bund-tool .toggle.optional {
+  background: var(--info);
+  border-color: var(--infoBorder);
+}
+
+.chatoyer-bund-tool .toggle strong {
+  font-size: 14px;
+}
+
+.chatoyer-bund-tool .panel {
+  display: none;
+  margin-top: 10px;
+}
+
+.chatoyer-bund-tool .tool-panel {
+  background: var(--info);
+  border: 1px solid var(--infoBorder);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.chatoyer-bund-tool .tool-panel .section-title {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.chatoyer-bund-tool .tool-panel .result {
+  background: var(--card);
+}
+
+.chatoyer-bund-tool .result {
+  background: var(--info);
+  border: 1px solid var(--infoBorder);
+  color: var(--brand-ash);
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-top: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.chatoyer-bund-tool .pill {
+  display: inline-block;
+  background: var(--brand-white);
+  border: 1px solid var(--brand-blue);
+  color: var(--brand-blue);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 10pt;
+  margin-left: 8px;
+}
+
+.chatoyer-bund-tool .pill-min {
+  background: var(--greenBg);
+  border-color: var(--greenBorder);
+  color: var(--greenInk);
+  font-size: 18px;
+  font-weight: 900;
+  padding: 10px 16px;
+  box-shadow: 0 2px 10px rgba(20, 83, 45, 0.12);
+}
+
+.chatoyer-bund-tool table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.chatoyer-bund-tool th,
+.chatoyer-bund-tool td {
+  padding: 10px;
+  border-bottom: 1px solid #eef2f7;
+  text-align: left;
+  vertical-align: top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+}
+
+.chatoyer-bund-tool th {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.chatoyer-bund-tool .table-wrap {
+  overflow: auto;
+  border: 1px solid #eef2f7;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.chatoyer-bund-tool .cfg-table {
+  background: var(--info);
+  border: 1px solid var(--infoBorder);
+}
+
+.chatoyer-bund-tool .cfg-table table {
+  background: var(--card);
+}
+
+/* Accessories */
+.chatoyer-bund-tool .acc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 760px;
+}
+
+.chatoyer-bund-tool .acc-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.chatoyer-bund-tool .acc-item input {
+  width: auto;
+  margin-top: 2px;
+}
+
+.chatoyer-bund-tool .acc-label {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.chatoyer-bund-tool .info {
+  margin-left: auto;
+  position: relative;
+}
+
+.chatoyer-bund-tool .info button {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #0f172a;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1;
+  font-size: 12px;
+}
+
+.chatoyer-bund-tool .tooltip {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 30px;
+  width: 290px;
+  background: #0f172a;
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  z-index: 50;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.chatoyer-bund-tool .info.open .tooltip {
+  display: block;
+}
+
+.chatoyer-bund-tool .recommended {
+  color: #059669;
+  font-weight: 800;
+}
+
+.chatoyer-bund-tool .caution {
+  color: #d97706;
+  font-weight: 800;
+}
+
+.chatoyer-bund-tool .not-recommended {
+  color: #dc2626;
+  font-weight: 800;
+}
+
+.chatoyer-bund-tool .rfq-panel {
+  display: none;
+  margin-top: 12px;
+  border-top: 1px solid #eef2f7;
+  padding-top: 12px;
+}
+
+@media (max-width: 520px) {
+  .chatoyer-bund-tool .acc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chatoyer-bund-tool .acc-summary {
+  max-width: 260px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: right;
+}
+
+.chatoyer-bund-tool .inline-panel [data-action="done"] {
+  display: none;
+}

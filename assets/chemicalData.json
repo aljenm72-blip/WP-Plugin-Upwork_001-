@@ -1,0 +1,2658 @@
+{
+  "#2 Fuel Oil": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "#6 Fuel Oil": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Chlorine Solution (20%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Acetic Acid (5%)": {
+    "PVC": "A",
+    "XR5": "B"
+  },
+  "Acetic Acid (50%)": {
+    "PVC": "X",
+    "XR5": "C"
+  },
+  "Acetone (30%)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Acrylonitrile (10%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Agricultural manure / fertiliser": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Ammonium bicarbonate": {
+    "PVC": "N",
+    "XR5": null
+  },
+  "Ammonium Phosphate": {
+    "PVC": "N",
+    "XR5": "T",
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Sulfate": {
+    "PVC": "N",
+    "XR5": "T",
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Animal Oil": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Antifreeze (ethylene glycol) 50%": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Aqua Regia": {
+    "PVC": null,
+    "XR5": "X"
+  },
+  "ASTM Fuel": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "ASTM Oil #2 (Flash pt. 240Âº C)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "ASTM Oil #3": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "Benzene": {
+    "PVC": "X",
+    "XR5": "X",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Biodiesel": {
+    "PVC": null,
+    "XR5": "B"
+  },
+  "Black Liquor (Typical)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Boric Acid": {
+    "PVC": "B",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Butane": {
+    "PVC": "B",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Butanol": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Calcium Chloride Solutions": {
+    "PVC": "B",
+    "XR5": "T"
+  },
+  "Calcium Hydroxide": {
+    "PVC": "A",
+    "XR5": "T"
+  },
+  "Carbon Dioxide": {
+    "PVC": "A",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Chloramine“ PW (0.05%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Chloramine“ PW (1%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Chlorine Solution": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "Chlorine“ PW (2 mg/l)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Chlorobenzene": {
+    "PVC": null,
+    "XR5": "X",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Chromic Acid": {
+    "PVC": "A",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Citrique Acid": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Clorox": {
+    "PVC": "N",
+    "XR5": "A"
+  },
+  "Conc. Ammonium Hydroxide": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Corn Oil": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Crude Oil": {
+    "PVC": "B",
+    "XR5": "A",
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Detergents Soap Solutions": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Diesel Fuel": {
+    "PVC": "B",
+    "XR5": "A",
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Diethyl Ether": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Dimethyl Sulfoxide (10%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Envirotemp® FR3": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Ethanol": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Ethanol (30%)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Ethyl Acetate": {
+    "PVC": "X",
+    "XR5": "C"
+  },
+  "Ethyl Alcohol": {
+    "PVC": "X",
+    "XR5": "A"
+  },
+  "Ethylene Dichloride": {
+    "PVC": null,
+    "XR5": "C"
+  },
+  "Ethylene Dichloride 0.1%": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Ferric Chloride": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Fertiliser Solution": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Furfural": {
+    "PVC": null,
+    "XR5": "X",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Gasoline": {
+    "PVC": "B",
+    "XR5": "B",
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Glycerin": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "H2O water vapour": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Hexane": {
+    "PVC": null,
+    "XR5": "A",
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Hydraulic Fluid- Petroleum Based": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Hydraulic Fluid- Phosphate": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Hydrocarbon Type II (40% Aromatic)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Hydrochloric Acid (36%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Hydrochloric Acid (50%)": {
+    "PVC": "X",
+    "XR5": "A"
+  },
+  "Hydrofluoric Acid (5%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Hydrofluoric Acid (50%)": {
+    "PVC": "X",
+    "XR5": "A"
+  },
+  "Hydrofluosilicic Acid (30%)": {
+    "PVC": "X",
+    "XR5": "A"
+  },
+  "Hydrogen Peroxide (5%)": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Hydrogen sulfide H2S": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Isobutanol": {
+    "PVC": "X",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Isoprophyl Alcohol": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Isopropyl Alcohol": {
+    "PVC": null,
+    "XR5": "T"
+  },
+  "Ivory Soap": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Jet": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "JP-4 Jet Fuel": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "JP-5 Jet Fuel": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "JP-8 Jet Fuel": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Kerosene": {
+    "PVC": "B",
+    "XR5": "T",
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Lactic Acid": {
+    "PVC": "A",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Magnesium Chloride": {
+    "PVC": null,
+    "XR5": "T"
+  },
+  "Magnesium Chloride (40%)": {
+    "PVC": "N",
+    "XR5": null
+  },
+  "Magnesium Hydroxide": {
+    "PVC": null,
+    "XR5": "T"
+  },
+  "Magnesium Hydroxide (10%)": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Methane": {
+    "PVC": "X",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Methanol": {
+    "PVC": "X",
+    "XR5": "A"
+  },
+  "Methyl Alcohol": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Methyl Alcohol (10%)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Methyl Ethyl Ketone": {
+    "PVC": "X",
+    "XR5": "X",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Mineral Spirits": {
+    "PVC": "N",
+    "XR5": "A"
+  },
+  "N-Serve® Nitrogen Stabilizer": {
+    "PVC": null,
+    "XR5": "C"
+  },
+  "Naphtha (30%)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Naphtha (White Gas)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Nitric Acid (5%)": {
+    "PVC": null,
+    "XR5": "B"
+  },
+  "Nitric Acid (50%)": {
+    "PVC": "X",
+    "XR5": "C"
+  },
+  "Nitrobenzene": {
+    "PVC": "X",
+    "XR5": null,
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Oleic Acid": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Olive oil": {
+    "PVC": "A",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Oxygenated Water": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Palm Oil": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Palm Oil (60Âº C)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Peanut oil": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Pentane": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Peracetic Acid“ PW (15%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Perchloroethylene": {
+    "PVC": "X",
+    "XR5": "C",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Phenol": {
+    "PVC": "X",
+    "XR5": "X",
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Phenol Formaldehyde": {
+    "PVC": "X",
+    "XR5": "B"
+  },
+  "Phosophoric Acid (100%)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Phosphoric Acid": {
+    "PVC": "A",
+    "XR5": null,
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Phosphoric Acid (50%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Phosphoric Acid (85%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Phthalate Plasticizer": {
+    "PVC": "X",
+    "XR5": "C"
+  },
+  "Potassium Acetate (50%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Potassium bicarbonate": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Potassium Chloride": {
+    "PVC": null,
+    "XR5": "T"
+  },
+  "Potassium Chloride (solution)": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Potassium Sulphate": {
+    "PVC": "N",
+    "XR5": "T"
+  },
+  "Propane": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Propanol": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Raw Linseed Oil": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "SAE-30 Oil": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "Salt Water (25%)": {
+    "PVC": "A",
+    "XR5": "B"
+  },
+  "Sea Water": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Shell Diala® Transformer Oil": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Sodium Acetate Solution": {
+    "PVC": null,
+    "XR5": "T"
+  },
+  "Sodium Bicarbonate": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Sodium Bisulfite Solution": {
+    "PVC": "N",
+    "XR5": "T"
+  },
+  "Sodium Hydroxide (10%)": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Sodium Hydroxide (60%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Sodium Hypochlorite (15%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Sodium Phosphate": {
+    "PVC": "N",
+    "XR5": "T"
+  },
+  "Styrene Monomer": {
+    "PVC": null,
+    "XR5": "C"
+  },
+  "Sulfuric Acid (10%, 60Âº C)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Sulfuric Acid (50%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Sulphuric Acid (30%)": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Sunflower oil": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Tanic Acid (50%)": {
+    "PVC": "B",
+    "XR5": "A"
+  },
+  "Terpene and Limonene": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "THF - Tetrahydrofuran": {
+    "PVC": null,
+    "XR5": "X"
+  },
+  "THF - Tetrahydrofuran (9%)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Toluene": {
+    "PVC": "X",
+    "XR5": "C",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Transformer Oil": {
+    "PVC": "B",
+    "XR5": null
+  },
+  "Turpentine": {
+    "PVC": "B",
+    "XR5": "A",
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Urea Ammonium Nitrogen": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Urea Formaldehyde": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Varsol": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Vegetable Oil": {
+    "PVC": "A",
+    "XR5": "A"
+  },
+  "Waste water pH 4 to 11": {
+    "PVC": "A",
+    "XR5": null
+  },
+  "Water": {
+    "PVC": null,
+    "XR5": "A",
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Water (82º C)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Water (93º C)": {
+    "PVC": "X",
+    "XR5": null
+  },
+  "Water (Deionized)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Water (LSI -5)": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "White Gas": {
+    "PVC": null,
+    "XR5": "A"
+  },
+  "Xylene": {
+    "PVC": "X",
+    "XR5": "C",
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Zinc Chloride": {
+    "PVC": "N",
+    "XR5": "T"
+  },
+  "Acetaldehyde": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetamide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetic Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Acetic Anhydride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetonitrile": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetophenone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetyl Chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Acetylene": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Acrylonitrile": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Adipic acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Alanine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Allyl Alcohol": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Allyl Chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Alum": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Aluminum Chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Aluminum Flurode": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Aluminum Hydroxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonia": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Aluminum Mitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Aluminum Oxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Aluminum Potassium Sulfate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Aluminum Sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Acetate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ammonium Carbonate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ammonium Chloride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ammonium Difluoride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ammonium Fluoride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Glycolate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Hydroxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Nitrate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ammonium Oxalate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Persulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ammonium Sulfide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ammonium Thiocyanate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Amyl Acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Amyl Alcohol": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Amyl Chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Aniline": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Aniline Hydrochloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Antimony Trichloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Aqueous Fire Fighting Foam (AFFF)": {},
+  "Arsenic Acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Barium Carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Barium Chloride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Barium Hydroxide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Barium Sulfide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Battery Acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Beef Tallow": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Beer": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Benzaldehyde": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Benzenesulfonic Acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Benzoic Acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Benzyl Acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Benzyl Alcohol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Benzyl Chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Bisulfite Solution": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Bitter Almond Oil": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Brake Fluid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Brine": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Bromine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Bromine Water": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Bromobenzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Bromochloromethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Butadiene": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Butanetriol": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Butene": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Butyl Acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Butyl Acrylate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Butyl Alcohol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Butyl Ether": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Butyl Phenol": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Butyl Stearate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Butylene Glycol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Butylphenol": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Butyric Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Cadmium Cyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Bicarbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Bisulfite": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Bromide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Carbide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Chlorate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Chloride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Calcium Hydroxyde": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Hypochlorite": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Calcium Nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Oxide Powder": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Phosphate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Calcium Sulfide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Camphor": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Camphor Oil": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Carbazole": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Carbolineum": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Carbon Disulfide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Carbon Tetrachloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Carbonic Acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Castor Oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Caustic Potash": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Cedar Wood Oil": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Cetyl Alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Chalk": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Chloramine": {},
+  "Chloric Acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Chlorine": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Chlorine Water": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Chloro Acetophenone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Chloroacetic Acid": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Chlorodifluoromethane": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Chloroethyl Alcohol": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Chloroform": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Chlorosulfonic acid": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Chromic Potassium Sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cinnamon Oil": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Citric Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Cresol": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Clophen A6k": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Coal gas (without Benzene)": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Coconut Fatty Alcohol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Coconut Oil": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Cod Liver Oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Copper Carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Copper Chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Coper Cyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Copper Fluoride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Copper Nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Copper Sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cotton Oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Creosote": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Crotonaldehyde": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Cumene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Cupric Chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cupric Fluoride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cupric Nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cupric Sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cuprous Chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cuprous Cyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cyclohexane": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Cyclohexanone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Decahydronaphthalene": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Decalin": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Densodrin": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Dextrin": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Diaminoethane": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Dibutyl Phthalate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dibutyl Sebacate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dichloroacetic Acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Dichlorobenzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dichlorodifluoromethane": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Dichloroethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dichloroethylene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dichlorofluoromethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Diesel Fuel for heating": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Diesel Oil": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Diethyl Benzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Diethyl Ethyl": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dimethyl Formamide": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Diethyl Ketone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Diethyl Malonate": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Dimethyl Phthalate (DMP)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dimethyl Sulfoxide (DMSO)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Diethylamine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dinitro ethylene glycol diluted": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dinonyl phthalate (DNP)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dioctyl phthalate (DOP)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Dioxane": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Dipropylene glycol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Emulsifiers": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Epichlorhydrin": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ether": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Ethyl acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl acrylate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl alcohol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ethyl benzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl benzoate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl butyrate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl chloride, Liquid": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl chloroacetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethyl cyanoacetate": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Ethyl lactate": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Ethylbenzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethylene dichloride": {},
+  "Ethylene glycol (Antifreeze)": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ethylene glycol monoethyl ether": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethylene glycol monoethyl ether acetate": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Ethylene glycol monomethyl ether": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Ethylene glycol monomethyl ether oleate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethylene oxide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Ethylhexanol-G": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Fats, edible oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Fatty alcohol sulfonates": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Ferric acetate": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Ferric chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ferric nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ferric sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ferrous chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ferrous sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Fixer for fotos": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Fluorides": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Fluorine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Fluorosilic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Formaldehyde solution": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Formamide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Formic Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Freon F-11": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Freon F-12": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Freon F-21": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Freon F-22": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Freon F-113": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Freon F-114": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Freon T-F": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Fruit pulp": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Fruit wine": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Furfuryl alcohol": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Fuel Oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Gallic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Gelatin": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Glucose": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Glue (bone glue)": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Glycerol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Glycerine": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Glycine": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Glycolic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Heptane": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Hexanetriol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hexyl alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydraulic Fluid (Petroleum based)": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrazine": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrazine hydrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrochloric Acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrofluoric Acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrofluosililic acid": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Hydrogen": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrogen bromide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydrogen chloride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Hydrogen cyanide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Hydrogen fluoride": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Hydrogen peroxide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Hydrogen sulfide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Hydroquinone": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Hydroxyaluminium di(acetate)": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Hydroxylamine disulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Iodine, tincture": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Iodoform": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Isobutyl acetate": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Iso Octane (ASTM Fuel A)": {},
+  "Isopropyl acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Isopropyl alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Isopropyl benzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Jam": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Jet fuel JP-3": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Jet fuel JP-4": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Jet fuel JP-5": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Juices": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Ketones": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Lactose": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lanolin": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Lard": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lauryl alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lauryl chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lead acetate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lead nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lead sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lead tetraethyl": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Linseed oil": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Liqueurs": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lithium bromide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Lube oils": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Machine oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium chlorite": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium hydroxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium iodide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Magnesium sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Maize-germ oil": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Mercuric chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Mercuric cyanide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Mercuric nitrate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Mercury": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Methyl acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl alcohol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Methyl amine": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Methyl benzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl bromide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl dichloroacetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methoxyethyl Oleate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl Isobutyl Ketone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl Propyl Ketone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Methyl sulfate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Methyl sulfuric acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Methylchloroacetate": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Methylene Chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Milk": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Mineral oil": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Mineral water": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Molasses": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Molasses wort": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Monochloroethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Morpholine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Motor oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Mowilith": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Mustard": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Naphtha": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Naphthalene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "nickel acetate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "nickel dichloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "nickel sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "nickelous nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Nicotine": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Nicotinic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Nitric Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Nitro benzoic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Nitrogen fertilizer": {},
+  "Nitroglycerine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Nitrohydrochloric acid": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Nitrose gases": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Nitrotoluene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Nitrous acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Nitrous oxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Octane": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Oils and fats, vegetable": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Oleic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Oleum": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Orange oil": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Oxalic acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Palm oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Palmitic acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Paraffin-emulsion": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Pectin": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Pentanol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Pentanone": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Perchloric Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Perfumes": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Phenylhydrazine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Phenylhydrazine hydrochloride": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Phosgene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Phosphates": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Phosphine": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Phosphorus oxychloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Phosphorus pentachloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Phosphorus pentoxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Phosphorus trichloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Picric acid": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Potassium acetate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium bitartrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium borate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium bromate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium bromide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium chlorate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium chromate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium cyanide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium dichromate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium ferrocyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium fluoride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium hydroxide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium hypochlorite": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium iodide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium manganate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium perchlorate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium permanganate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium persulfate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Potassium sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Potassium sulfide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Precipitated silica": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Propane liquid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Propargyl alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Propenyl alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Propionic acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Propyl alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Propylene": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Propylene glycol": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Propylene oxide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Pyridine": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Pyrogallic acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended",
+    "PVC 1370gsm": "Little or no effect, Not recommended"
+  },
+  "Ramasit": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Resorcinol": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Salicylic acid": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Salicylaldehyde": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Salt Water": {},
+  "Sea water": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Silicic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Silicofluoric acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Silicone oil": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Silver acetate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Silver cyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Silver nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Soaps": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Soapy solution": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium acetate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium benzoate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium bisulfate": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Sodium borate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium bromate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium bromide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium chlorate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium chloride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium chlorite": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Sodium chromate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium cyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium dichromate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium ferrocyanide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium fluoride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium hydrosulfite": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium hydroxide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium hypochlorite": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium iodide each": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium metabisulfite": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium nitrite": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium oxalate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium perborate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium perchlorate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium peroxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sodium persulfate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium phosphate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium silicate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium sulfate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium sulfide": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium sulfite": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sodium thiosulfate": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Soft soap": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Spindle oil": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Spinning bath acid 100mg CS2/l": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Spirit of wine": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Spirits": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Spirits of Turpentine": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Spruce oil": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Stannic chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Stannous chloride": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Starch solution": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Starch syrup": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Stearic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Styrene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Succinic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sugar beet juice": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sugar syrup": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Sulfur": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Sulfur dioxide": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Sulfur trioxide": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Sulfuric Acid": {
+    "PVC 900gsm": "Little or no effect, Not recommended, Some effect",
+    "PVC 1370gsm": "Little or no effect, Not recommended, Some effect"
+  },
+  "Sulfur Dioxide, Liq.": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Sulfur Salts": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Sulfurous acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Sulfuryl chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tallow": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Tannic acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Tar": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Tartaric Acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Tetrabromoethane (TBE)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tetrachloreethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tetrachloroethylene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tetrahydrofuran": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tetrahydronaphthalene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Thionyl Chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Transformer oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Tribromomethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tributyl citrate": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Tributyl phosphate (TBP)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Trichloroacetaldehyde": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Trichloroacetic acid": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Trichlorobenzene": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Trichloroethane": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Trichloroethylene (TRI)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Trichlorotrifluoroethane": {
+    "PVC 900gsm": "Not recommended, Some effect",
+    "PVC 1370gsm": "Not recommended, Some effect"
+  },
+  "Tricresyl phosphate (TCF)": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Triethanolamine (TEA)": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Triethylene glycol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Trimethylolpropane": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Trimethylpentane": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Trioctyl phosphate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Tripropylene glycol (TPG)": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Trisodium phosphate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Undecanol": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Urea": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Uric acid": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Urine": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Vaseline": {
+    "PVC 900gsm": "Some effect",
+    "PVC 1370gsm": "Some effect"
+  },
+  "Vaseline oil": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Vegetable oils": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Vinegar": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Vinyl acetate": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Vinyl chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Vinylidene chloride": {
+    "PVC 900gsm": "Not recommended",
+    "PVC 1370gsm": "Not recommended"
+  },
+  "Wax alcohol": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Wetting agent": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Whiskey": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "White Spirit": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Wines": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Yeast each": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Zinc carbonate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Zinc chloride": {
+    "PVC 900gsm": "Little or no effect, Some effect",
+    "PVC 1370gsm": "Little or no effect, Some effect"
+  },
+  "Zinc nitrate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Zinc oxide": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Zinc phosphate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Zinc stearate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  },
+  "Zinc sulfate": {
+    "PVC 900gsm": "Little or no effect",
+    "PVC 1370gsm": "Little or no effect"
+  }
+}
